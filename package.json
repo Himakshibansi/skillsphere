@@ -1,0 +1,12 @@
+{
+    "name": "skillsphere",
+    "version": "1.0.0",
+    "description": "AI Career Evolution Platform",
+    "main": "index.html",
+    "scripts": {
+        "dev": "python app.py"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
